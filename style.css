@@ -1,0 +1,162 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://media.istockphoto.com/id/926497236/photo/tropical-sea-in-summer.jpg?s=612x612&w=0&k=20&c=SgT--E-a5_UF4GPVnpC6r1IDtThuDiUHmtTbhHg5zJA=');
+    /* background: linear-gradient(to right,rgb(145, 199, 221) 60%,white); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Poppins', sans-serif;
+}
+.clear{
+  background-image: url('clear_sky.jpg');
+}
+.clouds{
+   background-image: url('cloud.jpg');
+}
+.rain {
+    background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg?cs=srgb&dl=pexels-pixabay-459451.jpg&fm=jpg');
+}
+.snow {
+    background-image: url('snow.jpg');
+}
+
+.default {
+    background-image: url('https://media.istockphoto.com/id/926497236/photo/tropical-sea-in-summer.jpg?s=612x612&w=0&k=20&c=SgT--E-a5_UF4GPVnpC6r1IDtThuDiUHmtTbhHg5zJA=');
+}
+.container{
+    padding: 1rem;
+    height: 85%;
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 3px 3px rgba(0,0,0,0.8);
+    background-color: rgba(34, 34, 34, 0.7);
+    gap: 0.7rem;
+}
+.head{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    p{
+        color: white;
+    }
+    h1{
+        color: orange;
+    }
+}
+.search_bar{
+    height: 15%;
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    padding:  1rem 0rem;
+    gap: 0.5rem;
+    input{
+      width: 85%;
+      height: 100%;
+      border-radius: 10px; 
+      outline: none;
+      border: none;
+      padding: 0.5rem;
+      background-color: rgba(34, 34, 34, 0.5);
+      color: white;
+    }
+    button{
+      width: 15%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      color: white;
+      background-color: orangered;
+      padding: 0.5rem;
+      border: none;
+      font-size: 1rem;
+      font-family: "Lilita One", sans-serif;
+    }
+}
+.todays_weather{
+  height: 35%;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 3px 3px rgba(0,0,0,0.8);
+  background-color: rgba(34, 34, 34, 0.3);
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  
+}
+.todays_weather:hover{
+  transition: all 0.3s ease-in-out 0s;
+  transform: rotatey(30deg);
+}
+.icon_c{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.place-info{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 0.6rem;
+}
+.name{
+  color: orange;
+  font-size: 3rem;
+}
+.temp{
+  color: white;
+}
+.sky_condition{
+  color: white;
+}
+.other_day{
+  height: 35%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  column-gap: 1rem;
+  padding: 0.5rem;
+}
+.day_container{
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 3px 3px rgba(0,0,0,0.8);
+    background-color: rgba(34, 34, 34, 0.2);
+    align-items: center;
+    border-radius: 10px;
+    justify-content: space-around;
+    padding: 0.5rem 0rem;
+}
+.day_container:hover{
+  transition: all 0.2s ease-in 0s;
+  transform: scale(1.05);
+}
+.day{
+    color: orange;
+    font-size: 1.5rem;
+}
+.deg{
+    color: white;
+    font-size: 1.5rem;
+}
